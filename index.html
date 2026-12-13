@@ -297,7 +297,7 @@ function cellHTML(c,b,t,k,rev){
   const late = !done && diff(s.start,t)<0;
   const dt = s.kind==='wait' ? `${s.days}日待つ<br>〜${md(s.end)}` : `${md(s.start)}までに`;
   return `<div class="sq ${s.kind} ${done?'done':''} ${here?'here':''} ${late?'late':''}">${here?KOMA:''}
-    <div class="no">${c.i+1}${s.kind==='wait'?'　⏳1回休み':''}</div>
+    <div class="no">${c.i+1}${s.kind==='wait'?' ⏳休み':''}</div>
     <div class="nm">${esc(s.name)}</div>
     <div class="dt">${dt}</div></div>`;
 }
